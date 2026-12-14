@@ -1,0 +1,5 @@
+.env
+.neo4j-server/
+neo4j/
+__pycache__/
+*.pyc
